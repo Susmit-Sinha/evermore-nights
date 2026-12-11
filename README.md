@@ -15,15 +15,6 @@ A custom-made theme for Vencord and BetterDiscord, inspired by Skyrim.
 1. Place `EvermoreNights.css` in the Vencord themes folder.
 2. Enable **Evermore Nights** from **Settings > Themes**.
 
-## Included assets
-
-- `evermoreStartup.webp`
-- `Mara.jpg`
-- `skyrimDirect.jpg`
-- `skyrimServerIcon.webp`
-- `skyrimServerIconTransparent.svg`
-- `skyrimServerNotification.webp`
-
 ## License and asset notice
 
 The MIT License applies to the original CSS theme and original assets created by the project author.
