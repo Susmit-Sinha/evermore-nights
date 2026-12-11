@@ -6,7 +6,7 @@ Evermore Nights is an unofficial, Skyrim-inspired Discord theme for BetterDiscor
 
 ### BetterDiscord
 
-1. Download `EvermoreNights.theme.css`.
+1. Download `EvermoreNights.css`.
 2. Place it in your BetterDiscord themes folder.
 3. Enable **Evermore Nights** from **Settings > Themes**.
 
