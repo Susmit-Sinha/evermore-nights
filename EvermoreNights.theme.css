@@ -1,0 +1,285 @@
+/**
+ * @name Evermore Nights
+ * @author Susmit-Sinha
+ * @description Skyrim-inspired Evermore Discord theme
+ * @version 1.0.0
+ * @source https://github.com/Susmit-Sinha/evermore-nights
+ * @website https://github.com/Susmit-Sinha/evermore-nights
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&display=swap');
+
+:root,
+.theme-dark,
+.theme-light {
+    color-scheme: dark;
+
+    --font-primary: 'JetBrains Mono', monospace;
+    --font-display: 'JetBrains Mono', monospace;
+    --font-code: 'JetBrains Mono', monospace;
+
+    --background-primary: rgba(10, 11, 15, 0.42);
+    --background-secondary: rgba(13, 14, 18, 0.62);
+    --background-secondary-alt: rgba(20, 19, 20, 0.68);
+    --background-tertiary: rgba(7, 8, 11, 0.42);
+    --background-floating: rgba(18, 17, 18, 0.94);
+    --background-mobile-primary: rgba(10, 11, 15, 0.42);
+    --background-mobile-secondary: rgba(13, 14, 18, 0.62);
+    --channeltextarea-background: rgba(12, 11, 11, 0.24);
+    --input-background: rgba(12, 11, 11, 0.3);
+    --modal-background: rgba(14, 14, 16, 0.96);
+    --modal-footer-background: rgba(10, 10, 12, 0.97);
+
+    --profile-gradient-primary-color: rgba(29, 28, 26, 0.98);
+    --profile-gradient-secondary-color: rgba(17, 18, 21, 0.98);
+    --profile-gradient-overlay-color: rgba(214, 162, 95, 0.04);
+    --profile-gradient-button-color: #b87950;
+    --profile-avatar-border-color: rgba(214, 162, 95, 0.55);
+    --profile-message-input-border-color: rgba(214, 162, 95, 0.28);
+    --profile-body-background-color: rgba(27, 26, 24, 0.98);
+    --profile-role-pill-background-color: rgba(214, 162, 95, 0.14);
+
+    --background-modifier-hover: hsla(35, 44%, 66%, 0.08);
+    --background-modifier-active: hsla(35, 44%, 66%, 0.14);
+    --background-modifier-selected: hsla(35, 44%, 66%, 0.12);
+    --background-modifier-accent: hsla(35, 35%, 76%, 0.12);
+
+    --header-primary: #f2e9dc;
+    --header-secondary: #d5c6b3;
+    --text-normal: #ddd2c3;
+    --text-muted: #a69b90;
+    --text-link: #e4b66e;
+    --interactive-normal: #b7a99a;
+    --interactive-hover: #f2e9dc;
+    --interactive-active: #f2e9dc;
+    --interactive-muted: #71665e;
+
+    --brand-experiment: #d6a25f;
+    --brand-experiment-560: #b87950;
+    --brand-500: #d6a25f;
+    --mention-background: hsla(35, 60%, 62%, 0.16);
+    --mention-foreground: #e4b66e;
+
+    --status-positive: #9baa7b;
+    --status-positive-background: hsla(78, 24%, 58%, 0.16);
+    --status-warning: #e4b66e;
+    --status-warning-background: hsla(37, 68%, 66%, 0.16);
+    --status-danger: #c56d5e;
+    --status-danger-background: hsla(9, 47%, 57%, 0.16);
+
+    --scrollbar-auto-thumb: #55453a;
+    --scrollbar-auto-track: #111113;
+    --scrollbar-thin-thumb: #55453a;
+    --scrollbar-thin-track: transparent;
+
+    /* Compatibility tokens used by parts of Discord's interface. */
+    --background-base-low: rgba(13, 14, 18, 0.62);
+    --background-base-lower: rgba(10, 11, 15, 0.42);
+    --background-base-lowest: rgba(7, 8, 11, 0.32);
+    --text-default: #ddd2c3;
+    --text-subtle: #a69b90;
+    --border-subtle: hsla(35, 35%, 76%, 0.1);
+    --border-normal: hsla(35, 35%, 76%, 0.17);
+}
+
+#app-mount :is([class*="userPopout"], [class*="userProfile"], [class*="profilePanel"], .custom-user-profile-theme) {
+    --background-floating: rgba(27, 26, 24, 0.98) !important;
+    --background-surface-high: rgba(29, 28, 26, 0.98) !important;
+    --user-profile-overlay-background: rgba(29, 28, 26, 0.98) !important;
+    --bg-surface-overlay: rgba(29, 28, 26, 0.98) !important;
+    --bg-mod-faint: rgba(27, 26, 24, 0.98) !important;
+    --popout-color: rgba(29, 28, 26, 0.98) !important;
+    --popout-color-alt: rgba(27, 26, 24, 0.98) !important;
+    --card-color: rgba(29, 28, 26, 0.98) !important;
+    --profile-gradient-primary-color: rgba(29, 28, 26, 0.98) !important;
+    --profile-gradient-secondary-color: rgba(17, 18, 21, 0.98) !important;
+    --profile-gradient-overlay-color: rgba(214, 162, 95, 0.04) !important;
+    --profile-body-background-color: rgba(27, 26, 24, 0.98) !important;
+}
+
+#app-mount :is([class*="userPopoutOuter"], [class*="userProfileOuter"], [class*="userProfileModalOuter"], [class*="profilePanel"]) {
+    background-color: rgba(27, 26, 24, 0.98) !important;
+}
+
+html,
+body,
+button,
+input,
+textarea,
+select {
+    font-family: 'JetBrains Mono', monospace;
+}
+
+body {
+    background: #08090c;
+    font-weight: 300;
+    letter-spacing: -0.035ch;
+}
+
+#app-mount {
+    isolation: isolate;
+    background: transparent !important;
+    min-height: 100vh;
+}
+
+#app-mount::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(180deg, rgba(5, 6, 10, 0.12), rgba(11, 8, 7, 0.04) 48%, rgba(5, 4, 3, 0.18)), #08090c url("https://cdn.jsdelivr.net/gh/Susmit-Sinha/evermore-nights@main/Mara.jpg") center / cover no-repeat;
+    pointer-events: none;
+}
+
+#app-mount [class*="channelTextArea"],
+#app-mount [class*="scrollableContainer"] {
+    background: rgba(8, 9, 12, 0.24) !important;
+}
+
+#app-mount #channels [data-list-item-id^="channels___"] {
+    transition: transform 0.2s ease;
+}
+
+#app-mount #channels [data-list-item-id^="channels___"]:hover {
+    transform: translateX(4px);
+}
+
+#app-mount #channels [data-list-item-id^="channels___"]:active {
+    transform: translateX(2px);
+}
+
+#app-mount [data-list-item-id^="private-channels-"] {
+    transition: transform 0.2s ease;
+}
+
+#app-mount [data-list-item-id^="private-channels-"]:hover {
+    transform: translateX(4px);
+}
+
+#app-mount [data-list-item-id^="private-channels-"]:active {
+    transform: translateX(2px);
+}
+
+#app-mount [class*="membersWrap"] [class*="member__"] {
+    transition: transform 0.2s ease;
+}
+
+#app-mount [class*="membersWrap"] [class*="member__"]:hover {
+    transform: translateX(4px);
+}
+
+#app-mount [class*="membersWrap"] [class*="member__"]:active {
+    transform: translateX(2px);
+}
+
+code,
+pre {
+    font-family: 'JetBrains Mono', monospace;
+}
+
+#app-mount [class^="quickswitcher"],
+#app-mount [class*=" quickswitcher"] {
+    position: relative !important;
+    isolation: isolate;
+    overflow: visible !important;
+    background-color: var(--background-floating) !important;
+    border: 21px solid rgba(214, 162, 95, 0.78) !important;
+    border-radius: 8px !important;
+    box-shadow:
+        0 0 0 7px rgba(214, 162, 95, 0.74),
+        0 0 0 16px rgba(214, 162, 95, 0.64),
+        0 0 36px 20px rgba(214, 162, 95, 0.62),
+        0 0 60px 26px rgba(214, 162, 95, 0.44),
+        0 0 88px 38px rgba(214, 162, 95, 0.28),
+        0 0 112px 44px rgba(214, 162, 95, 0.18),
+        0 0 140px 52px rgba(214, 162, 95, 0.12),
+        0 0 168px 60px rgba(214, 162, 95, 0.08),
+        0 0 220px 76px rgba(214, 162, 95, 0.05),
+        inset 0 0 22px rgba(214, 162, 95, 0.20) !important;
+    color: var(--text-normal);
+}
+
+#app-mount [class^="quickswitcher"]::before,
+#app-mount [class*=" quickswitcher"]::before {
+    content: none;
+}
+
+#app-mount svg:has(foreignObject [data-list-item-id^="guildsnav___"]:not([data-list-item-id="guildsnav___home"])) {
+    overflow: visible !important;
+}
+
+#app-mount svg:has(foreignObject [data-list-item-id^="guildsnav___"]:not([data-list-item-id="guildsnav___home"]):is(:hover, [aria-selected="true"], [aria-current="page"], :has([class*="selected"]), :has([aria-selected="true"]))) {
+    filter: drop-shadow(0 0 3px rgba(214, 162, 95, 0.95)) drop-shadow(0 0 8px rgba(214, 162, 95, 0.68)) !important;
+}
+
+#app-mount svg:has(foreignObject [data-list-item-id^="guildsnav___"]:not([data-list-item-id="guildsnav___home"])) foreignObject [data-list-item-id^="guildsnav___"]:not([data-list-item-id="guildsnav___home"]) {
+    transition: filter 0.2s ease;
+}
+
+#app-mount svg:has(foreignObject [data-list-item-id^="guildsnav___"]:not([data-list-item-id="guildsnav___home"]):is(:hover, [aria-selected="true"], [aria-current="page"], :has([class*="selected"]), :has([aria-selected="true"]))) foreignObject [data-list-item-id^="guildsnav___"]:not([data-list-item-id="guildsnav___home"]) {
+    filter: drop-shadow(0 0 2px rgba(214, 162, 95, 0.95)) drop-shadow(0 0 6px rgba(214, 162, 95, 0.72)) drop-shadow(0 0 10px rgba(214, 162, 95, 0.42)) !important;
+}
+
+#app-mount [data-list-item-id="guildsnav___home"] {
+    position: relative !important;
+    border-radius: 35% !important;
+    overflow: hidden !important;
+    isolation: isolate;
+}
+
+#app-mount [data-list-item-id="guildsnav___home"]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    border-radius: inherit;
+    background: url("https://raw.githubusercontent.com/Susmit-Sinha/evermore-nights/main/directMessages.jpeg") center / cover no-repeat;
+    pointer-events: none;
+}
+
+#app-mount [data-list-item-id="guildsnav___home"] svg {
+    opacity: 0 !important;
+}
+
+#app-mount svg:has(foreignObject [data-list-item-id="guildsnav___home"]) {
+    overflow: visible !important;
+    transition: filter 0.2s ease;
+}
+
+#app-mount svg:has(foreignObject [data-list-item-id="guildsnav___home"]:is(:hover, [aria-selected="true"], [aria-current="page"], :has([class*="selected"]), :has([aria-selected="true"]))) {
+    filter: drop-shadow(0 0 3px rgba(255, 55, 55, 0.95)) drop-shadow(0 0 8px rgba(220, 0, 0, 0.68)) !important;
+}
+
+#app-mount #channels a svg.icon_TNyK-N {
+    color: transparent !important;
+    background: url("https://raw.githubusercontent.com/Susmit-Sinha/evermore-nights/main/skyrimServerIconTransparent.svg") center / contain no-repeat !important;
+}
+
+#app-mount #channels a svg.icon_TNyK-N * {
+    opacity: 0 !important;
+}
+
+#app-mount [class*="wrapper"][class*="overlay"] > span[class*="item"] {
+    width: 14px !important;
+    height: 14px !important;
+    border-radius: 0 !important;
+    background-color: transparent !important;
+    background-image: url("https://cdn.jsdelivr.net/gh/Susmit-Sinha/evermore-nights@main/skyrimServerNotification.webp") !important;
+    background-position: center !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+}
+
+#app-mount svg:has(foreignObject [data-list-item-id^="guildsnav___"]:not([data-list-item-id="guildsnav___home"]):is([aria-selected="true"], [aria-current="page"], :has([class*="selected"]), :has([aria-selected="true"]))) [class*="wrapper"][class*="overlay"] > span[class*="item"] {
+    background-image: none !important;
+}
+
+#app-mount [data-list-item-id="guildsnav___home"] [class*="wrapper"][class*="overlay"] > span[class*="item"],
+#app-mount svg:has(foreignObject [data-list-item-id="guildsnav___home"]) [class*="wrapper"][class*="overlay"] > span[class*="item"],
+#app-mount li:has([data-list-item-id="guildsnav___home"]) [class*="wrapper"][class*="overlay"],
+#app-mount [class*="listItem"]:has([data-list-item-id="guildsnav___home"]) [class*="wrapper"][class*="overlay"] {
+    background-image: none !important;
+    display: none !important;
+}
+
+
